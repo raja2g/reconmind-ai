@@ -1,0 +1,11 @@
+"""ReconMind AI: explainable multi-agent financial reconciliation (IIT Patna capstone).
+
+Package layout, built step by step (see Blueprint v1):
+    settings       configuration read from environment variables
+    logging_setup  logging with correlation IDs and secret redaction
+    (later steps)  db, ingest, rules, ai, agent, approvals, evaluation, ui
+
+This file holds no runtime logic, so it has no logger. It only exposes the version.
+"""
+
+__version__ = "0.1.0"

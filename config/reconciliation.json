@@ -1,0 +1,34 @@
+{
+  "description": "Demo financial policy only; have an accounting SME approve account pairings and amount basis.",
+  "default_scenario": "lease_invoice",
+  "scenarios": {
+    "lease_invoice": {
+      "description": "Across approved GL pairs; AB can offset one or several KR/KG documents.",
+      "company_codes": [
+        "*"
+      ],
+      "ab_gl_accounts": [
+        "220100"
+      ],
+      "counterpart_gl_accounts": [
+        "220200"
+      ],
+      "ab_document_type": "AB",
+      "counterpart_document_types": [
+        "KR",
+        "KG"
+      ],
+      "amount_field": "amount_local",
+      "currency_field": "local_currency",
+      "max_counterparts": 5,
+      "max_candidates_per_ab": 25,
+      "amount_tolerance": "0.00",
+      "gl_pairs": [
+        {
+          "ab_gl": "220100",
+          "counterpart_gl": "220200"
+        }
+      ]
+    }
+  }
+}
